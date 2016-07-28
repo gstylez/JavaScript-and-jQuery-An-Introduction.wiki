@@ -1,4 +1,4 @@
-# Welcome to the JavaScript-and-jQuery-An-Introduction wiki!
+Welcome to the JavaScript-and-jQuery-An-Introduction wiki!
 
 ## JavaScript and jQuery An Introduction: Course Syllabus Summer 2016
 
